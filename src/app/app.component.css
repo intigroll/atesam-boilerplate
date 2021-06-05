@@ -1,0 +1,55 @@
+.container {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  height: 100%;
+}
+
+.container .header {
+  border: 2px solid black;
+  padding: 5px;
+  margin: 5px;
+}
+
+.container .header img {
+  display: block;
+  margin: 5px auto;
+}
+
+.container .header h1 {
+  text-align: center;
+  display: block;
+}
+
+.container .main {
+  -webkit-box-flex: 1;
+      -ms-flex: 1;
+          flex: 1;
+  background-color: lightblue;
+  border: 2px solid black;
+  padding: 5px;
+  margin: 5px;
+}
+
+.container .main img {
+  width: 150px;
+  height: auto;
+  padding: 50px;
+  display: inline-block;
+}
+
+.container .main .tech-name {
+  font-size: xx-large;
+  display: inline-block;
+}
+
+.container .footer {
+  border: 2px solid black;
+  padding: 5px;
+  margin: 5px;
+}
+/*# sourceMappingURL=app.component.css.map */
